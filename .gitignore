@@ -1,0 +1,31 @@
+# Kernel module artifacts
+*.o
+*.ko
+*.mod
+*.mod.c
+*.symvers
+*.order
+
+# Kernel temp files
+.*.cmd
+.tmp_versions/
+
+# Build outputs
+modules.order
+Module.symvers
+
+# Editor/temp files
+*~
+*.swp
+
+# Images/screenshots
+*.png
+*.jpg
+*.jpeg
+
+# Misc local files
+cac
+redzone
+upgrade
+thoery
+github_networking_cybersec_hft_distribute
